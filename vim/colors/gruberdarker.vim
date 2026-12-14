@@ -29,10 +29,10 @@
   endif
 "}}}
 " {{{ Colors
-  let s:gruberFG=['#e4e4ef', '253']
-  let s:gruberFG1=['#f4f4ff', '254']
-  let s:gruberFG2=['#f5f5ff', '240']
-  let s:gruberFG3=['#65737e', '243']
+  let s:gruberFG=['#cccccc', '253']
+  let s:gruberFG1=['#cccccc', '254']
+  let s:gruberFG2=['#cccccc', '240']
+  let s:gruberFG3=['#cccccc', '243']
   let s:gruberWhite=['#ffffff', '15']
   let s:gruberBlack=['#000000', '0']
   let s:gruberBG=['#181818', '233']
