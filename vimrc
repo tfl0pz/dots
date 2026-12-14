@@ -30,7 +30,8 @@ nnoremap <leader><Left> :tabprevious<CR>
 nnoremap <leader><Right> :tabnext<CR>
 nnoremap <leader>mo :e ~/dev/mondq<CR>:cd ~/dev/mondq<CR>
 nnoremap <leader>mb :e ~/dev/mondq/backend<CR>:cd ~/dev/mondq/backend<CR>
-nnoremap <leader>t :botright terminal ++rows=12<CR>
+nnoremap <leader>ts :botright terminal ++rows=12<CR>
+nnoremap <leader>tt :tabnew terminal<CR>
 nnoremap <leader>ce :e ~/.vimrc<CR>
 nnoremap <leader>cr :so ~/.vimrc<CR>
 nnoremap <leader>cd :colorscheme gruberdarker<CR>
@@ -42,6 +43,7 @@ nnoremap <silent> <leader>h :let @/='\<'.expand('<cword>').'\>'<CR>:set hlsearch
 nnoremap <leader>ch :noh<CR>
 nnoremap <leader>qo :copen<CR>
 nnoremap <leader>qc :cclose<CR>
+nnoremap <leader>/ /\<<C-r><C-w>\>
 
 " Mouse & Clipboard
 if !has('gui_running') && !has('nvim')
