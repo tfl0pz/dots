@@ -103,7 +103,7 @@ endif
 " Run shell command in a scratch split without leading blank line
 command! -nargs=+ -complete=shellcmd R new | setlocal buftype=nofile bufhidden=wipe noswapfile | r !<args> 
 
-# Fix for netrw double click
+" Fix for netrw double click
 augroup NetrwMouseFix
   autocmd!
   autocmd GUIEnter * set mouse=a
