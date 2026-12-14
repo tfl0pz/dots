@@ -1,3 +1,7 @@
+if filereadable(expand("~/.vimrc.local"))
+  source ~/.vimrc.local
+endif
+
 runtime ftplugin/man.vim
 packadd comment
 syntax on
