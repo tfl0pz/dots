@@ -7,6 +7,7 @@ set number
 set laststatus=2
 set statusline=%F%m%=%3p%%\ %l:%c
 set guifont=JetBrains\ Mono:h16
+set fillchars+=vert:▏
 
 " Search
 set incsearch
