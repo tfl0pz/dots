@@ -1,7 +1,3 @@
-if filereadable(expand("~/.vimrc.local"))
-  source ~/.vimrc.local
-endif
-
 runtime ftplugin/man.vim
 packadd comment
 syntax on
@@ -115,4 +111,9 @@ augroup NetrwMouseFix
   autocmd FileType netrw nmap <buffer> <2-LeftMouse> <CR>
   autocmd FileType netrw xmap <buffer> <2-LeftMouse> <Esc><CR>
 augroup END
+
+if filereadable(expand("~/.vimrc.local"))
+  source ~/.vimrc.local
+endif
+
 
