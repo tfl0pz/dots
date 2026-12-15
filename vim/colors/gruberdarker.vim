@@ -224,6 +224,6 @@ let g:terminal_color_7=s:gruberFG[0]
 let g:terminal_color_15=s:gruberFG[0]
 
 let g:terminal_color_background=s:gruberBG1[0]
-let g:terminal_color_foreground=s:gruberWhite[0]
+let g:terminal_color_foreground=s:gruberFG[0]
 
 
