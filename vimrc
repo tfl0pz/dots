@@ -8,6 +8,7 @@ set laststatus=2
 set statusline=%F%m%=%3p%%\ %l:%c
 set guifont=JetBrains\ Mono:h16
 set fillchars+=vert:▏
+set visualbell
 
 " Search
 set incsearch
@@ -32,7 +33,7 @@ nnoremap <leader><Right> :tabnext<CR>
 nnoremap <leader>mo :e ~/dev/mondq<CR>:cd ~/dev/mondq<CR>
 nnoremap <leader>mb :e ~/dev/mondq/backend<CR>:cd ~/dev/mondq/backend<CR>
 nnoremap <leader>ts :botright terminal ++rows=12<CR>
-nnoremap <leader>tt :tabnew terminal<CR>
+nnoremap <leader>tt :tab terminal<CR>
 nnoremap <leader>ce :e ~/.vimrc<CR>
 nnoremap <leader>cr :so ~/.vimrc<CR>
 nnoremap <leader>cd :colorscheme gruberdarker<CR>
