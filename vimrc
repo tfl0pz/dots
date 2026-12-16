@@ -37,7 +37,7 @@ nnoremap <leader>tt :tab terminal<CR>
 nnoremap <leader>ce :e ~/.vimrc<CR>
 nnoremap <leader>cr :so ~/.vimrc<CR>
 nnoremap <leader>cd :colorscheme gruberdarker<CR>
-nnoremap <leader>cl :colorscheme thegoodluck<CR>
+nnoremap <leader>cl :colorscheme jblow<CR>
 nnoremap <leader>nn :windo set nonumber norelativenumber<CR>
 nnoremap <leader>nu :windo set number norelativenumber<CR>
 nnoremap <leader>nr :windo set relativenumber<CR>
