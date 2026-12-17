@@ -3,7 +3,7 @@ packadd comment
 syntax on
 filetype plugin indent on
 
-set number
+set nonumber
 set laststatus=2
 set statusline=%F%m%=%3p%%\ %l:%c
 set guifont=JetBrains\ Mono:h16
@@ -43,8 +43,8 @@ nnoremap <leader>nu :windo set number norelativenumber<CR>
 nnoremap <leader>nr :windo set relativenumber<CR>
 nnoremap <silent> <leader>h :let @/='\<'.expand('<cword>').'\>'<CR>:set hlsearch<CR>
 nnoremap <leader>ch :noh<CR>
-nnoremap <leader>qo :copen<CR>
-nnoremap <leader>qc :cclose<CR>
+nnoremap <leader>cc :copen<CR>
+nnoremap <leader>cx :cclose<CR>
 nnoremap <leader>/ /\<<C-r><C-w>\>
 
 " Mouse & Clipboard
